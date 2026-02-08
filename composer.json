@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "classmap": [
+      "application/",
+      "controllers/",
+      "models/",
+      "game/",
+      "views/"
+    ]
+  }
+}
